@@ -1,0 +1,31 @@
+🥤 Coca-Cola Landing Page
+Projeto acadêmico de uma landing page inspirada na Coca‑Cola, desenvolvido com HTML5 e CSS3, com o objetivo de praticar estruturação de páginas, estilização e animações em CSS.
+📌 Tecnologias utilizadas
+
+HTML5
+CSS3
+Flexbox
+Google Font (Oswald)
+
+📂 Estrutura do projeto
+
+HTML: estrutura da página (header, menu, conteúdo principal, ícones e imagens)
+CSS: layout, cores, posicionamento, animações e efeitos hover
+Assets: imagens das redes sociais e produtos
+
+✨ Funcionalidades
+
+Menu de navegação com animação
+Botão com efeito hover
+Ícones de redes sociais interativos
+Elemento visual decorativo com clip-path
+Imagens com rotação para efeito estético
+
+▶️ Como executar
+
+Faça o download ou clone do projeto
+Abra o arquivo index.html no navegador
+Garanta que a pasta assets esteja no mesmo diretório
+
+🎯 Objetivo acadêmico
+Este projeto foi desenvolvido com fins educacionais, para aprendizado e prática de HTML e CSS, especialmente Flexbox, posicionamento e transições.
