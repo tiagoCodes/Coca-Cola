@@ -1,0 +1,183 @@
+@import url('https://fonts.google.com/specimen/Oswald');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Oswald', sans-serif;
+}
+
+section {
+    position: relative;
+    /*mantem o elemento no fluxo normal, mais permite mover usando top, bottom, left e right*/
+    width: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+    /* impede a barra de rolagem*/
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.circle {
+    inset: 0;
+    position: absolute;
+    /*cria um elemento que não se move */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    clip-path: circle(50% at bottom right);
+    /* cria um círculo em baixo e a direita*/
+
+}
+
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px 100px;
+    display: flex;
+    justify-content: space-between;   /*distribui os itens com espaço igual entre eles.*/
+    align-items: center;
+    color: azure;
+     margin-top: -50px;
+}
+
+header a img {
+    width: 300px;
+    height: 200px;
+   
+
+}
+
+header .menu ul {
+    display: flex;
+    position: relative;
+}
+
+header .menu li {
+    list-style: none;
+    /*tira as bolinhas da lista*/
+    margin-right: 100px;
+}
+
+header .menu a {
+    display: inline-block;
+    color: azure;
+    font-weight: 500;
+    margin-left: 40px;
+    text-decoration: none;    /*tira o sublinhado*/
+    font-size: 19px;
+    transition: 0.5s ease-in-out;
+}
+
+header .menu a:hover{
+    transform:translateY(-10px) ;
+}
+
+.container {
+    display: block;
+    margin-top: 100px;
+    color: white;
+    width: 600px;
+    height: 500px;
+    padding: 40px;
+    margin-left: 30px;
+    
+}
+.container h2{
+    font-size: 40px;
+    margin-top: 40px;
+}
+.container h1{
+    font-size: 120px;
+    color:red;
+}
+.container p{
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+.container button{
+    font-size: 20px;
+    margin-top: 40px;
+}
+input{
+    color: white;
+    margin-top: 50px;
+    width: 200px;
+    height: 40px;
+    background-color:red ;
+    border: none;
+    border-radius: 10px;
+    font-size: 13pt;
+    transition: 0.5s ease-in-out; /*uma animação suave quando um estilo muda. ease-in-out → começa devagar, acelera e termina devagar*/
+    letter-spacing: 1px; /*espaçamento entre as letras*/
+}
+input:hover{
+    transform: translateY(-10px);/*move o elemento 10 pixels para cima no eixo vertical (Y).*/
+    cursor: pointer;
+}
+.icons{
+    position: absolute;
+    bottom: 40px;
+    left:100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icons li{
+    list-style: none;
+}
+.icons li a{
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background-color: #222;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 18px;
+    transition: 0.5s ease-in-out;
+    
+}
+.icons li a:hover{
+    
+    transform: translateY(-10px);
+    background-color: red;
+}
+.icons li a img{
+    filter: invert(1);
+    transform: scale(0.5);
+    transition: 0.5s ease-in-out; 
+}
+.box{
+    position: absolute;
+    right: 0;
+    bottom: -40px;
+}
+
+.box img{
+    width: 200px;
+}
+.box .lt1{
+    transform: rotate(-15deg);
+
+}
+.box .lt2{
+    transform: rotate(5deg);
+}
+.box .lt3{
+    transform: rotate(15deg);
+}
+.box .lt4{
+    transform: rotate(-15deg);
+}
+
+
+
+
